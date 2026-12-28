@@ -1,6 +1,6 @@
 # data-census
 
-Census layers for [Chat Maps](https://www.furfle.com) ([chat-maps/website](https://github.com/furflehq/website), `js/plugins/census/`).
+Census layers for [Chat Maps](https://www.furfle.com) ([furflehq/website](https://github.com/furflehq/website), `js/plugins/census/`).
 They are Statistics Canada's 2021 census areas with a curated set of census
 values, as [FlatGeobuf](https://flatgeobuf.org/) files that the app reads by
 HTTP range requests: a map fetches only the areas in its view, as whole
